@@ -12,8 +12,6 @@ const project = {
   journal={arXiv preprint arXiv:2609.38748},
   year={2026}
 }`,
-  paperUrl: "https://arxiv.org/abs/2609.38748",
-  codeUrl: "https://github.com/vivoCameraResearch/StereoBind",
 };
 
 const media = {
@@ -139,21 +137,6 @@ if (project.bibtex.trim()) {
   bibtex.textContent = project.bibtex;
   bibtex.hidden = false;
 }
-
-function activateLink(id, url, label, className) {
-  if (!url.trim()) return;
-  const old = document.getElementById(id);
-  const link = document.createElement("a");
-  link.id = id;
-  link.className = className;
-  link.href = url;
-  link.textContent = label;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  old.replaceWith(link);
-}
-activateLink("paper-link", project.paperUrl, "Paper ↗", "button button-primary");
-activateLink("code-link", project.codeUrl, "Code ↗", "button button-code");
 
 for (const grid of document.querySelectorAll("[data-results]")) {
   const category = grid.dataset.results;

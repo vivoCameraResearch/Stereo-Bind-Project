@@ -10,7 +10,7 @@ The paper title and abstract are already filled. The page keeps media empty unti
 
 ## Paper and code links
 
-Set `paperUrl` and `codeUrl` in the `project` object near the top of `dist/content.js`. Until real URLs are supplied, the two top-of-page buttons remain disabled. Use anonymous destinations if the page is shared during double-blind review.
+Edit the `href` attributes of `#paper-link` and `#code-link` directly in `index.html` so both links work before JavaScript loads. Use anonymous destinations if the page is shared during double-blind review.
 
 ## Fixed media slots
 
